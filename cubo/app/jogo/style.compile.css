@@ -1,0 +1,105 @@
+/* Fundo geral */
+.container-jogo {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b000b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card principal */
+.card-jogo {
+  background: #1a001a;
+  padding: 30px;
+  border-radius: 16px;
+  width: 650px;
+  text-align: center;
+  border: 1px solid #310331;
+  box-shadow: 0 0 25px rgba(49, 3, 49, 0.6);
+}
+
+/* Título */
+.titulo-jogo {
+  color: #b84db8;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+/* Rodada */
+.card-jogo h2 {
+  color: #d8b8d8;
+  margin-bottom: 20px;
+}
+
+/* Área dos jogadores */
+.jogadores {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+/* Cada jogador */
+.jogadores div {
+  flex: 1;
+  background: #220022;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #310331;
+}
+
+/* Nome do jogador */
+.jogadores h3 {
+  color: #cfa6cf;
+  margin-bottom: 10px;
+}
+
+/* Dados */
+.jogadores img {
+  margin: 5px;
+  filter: drop-shadow(0 0 6px rgba(184, 77, 184, 0.5));
+}
+
+/* Resultado da rodada */
+.card-jogo h3 {
+  color: #e6cce6;
+  margin: 15px 0;
+}
+
+/* Placar */
+.placar {
+  margin: 15px 0;
+  color: #d8b8d8;
+}
+
+.placar p:first-child {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Botão */
+.botao {
+  background: #310331;
+  color: #e6cce6;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #4d004d;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.botao:hover {
+  background: #4d004d;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(184, 77, 184, 0.4);
+}
+
+/* Tela final */
+.card-jogo h2:last-of-type {
+  margin-top: 20px;
+  color: #b84db8;
+}

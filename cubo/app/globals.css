@@ -1,0 +1,71 @@
+/* Fundo geral */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0b000b; /* preto puxado pro roxo */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Card principal */
+.card {
+  background: #1a001a; /* roxo bem escuro */
+  padding: 40px;
+  border-radius: 16px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(49, 3, 49, 0.6);
+  border: 1px solid #310331;
+}
+
+/* Título */
+.titulo {
+  color: #b84db8; /* roxo mais claro pra destaque */
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Descrição */
+.descricao {
+  color: #cfa6cf;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+/* Regras */
+.regras {
+  text-align: left;
+  margin-bottom: 25px;
+  color: #d8b8d8;
+  font-size: 14px;
+}
+
+.regras ul {
+  margin-top: 10px;
+  padding-left: 18px;
+}
+
+.regras li {
+  margin-bottom: 6px;
+}
+
+/* Botão */
+.botao {
+  background: #310331;
+  color: #e6cce6;
+  padding: 14px;
+  width: 100%;
+  border: 1px solid #4d004d;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Hover bonito */
+.botao:hover {
+  background: #4d004d;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(184, 77, 184, 0.4);
+}
