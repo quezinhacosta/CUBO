@@ -14,10 +14,10 @@ export default function Home() {
     <main className="container">
       <div className="card">
 
-        <h1 className="titulo">Jogo de Dados</h1>
+        <h1 className="titulo">Jogo dos dados</h1>
 
         <p className="descricao">
-          Bem-vindo ao jogo de dados! Prepare-se para uma disputa emocionante entre dois jogadores.
+          Bem-vindo ao jogo dos dados!
         </p>
 
         <div className="regras">
@@ -32,7 +32,7 @@ export default function Home() {
         </div>
 
         <button className="botao" onClick={iniciarJogo}>
-          Iniciar Jogo
+          Inicie o jogo aqui
         </button>
 
       </div>

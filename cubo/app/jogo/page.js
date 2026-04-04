@@ -5,7 +5,6 @@ import "./style.compile.css";
 
 export default function JogoPage() {
   const [rodada, setRodada] = useState(1);
-  const [jogadorAtual, setJogadorAtual] = useState(1);
 
   const [dados1, setDados1] = useState([1, 1]);
   const [dados2, setDados2] = useState([1, 1]);
@@ -17,20 +16,16 @@ export default function JogoPage() {
   const [fim, setFim] = useState(false);
 
   function rolarDados() {
-    const d1 = Math.ceil(Math.random() * 6);
-    const d2 = Math.ceil(Math.random() * 6);
+    const d1j1 = Math.ceil(Math.random() * 6);
+    const d2j1 = Math.ceil(Math.random() * 6);
 
-    if (jogadorAtual === 1) {
-      setDados1([d1, d2]);
-      setJogadorAtual(2);
-    } else {
-      setDados2([d1, d2]);
-      calcularResultado(d1, d2);
-    }
-  }
+    const d1j2 = Math.ceil(Math.random() * 6);
+    const d2j2 = Math.ceil(Math.random() * 6);
 
-  function calcularResultado(d1j2, d2j2) {
-    const soma1 = dados1[0] + dados1[1];
+    setDados1([d1j1, d2j1]);
+    setDados2([d1j2, d2j2]);
+
+    const soma1 = d1j1 + d2j1;
     const soma2 = d1j2 + d2j2;
 
     if (soma1 > soma2) {
@@ -47,13 +42,11 @@ export default function JogoPage() {
       setFim(true);
     } else {
       setRodada((prev) => prev + 1);
-      setJogadorAtual(1);
     }
   }
 
   function reiniciar() {
     setRodada(1);
-    setJogadorAtual(1);
     setDados1([1, 1]);
     setDados2([1, 1]);
     setResultado("");
@@ -65,22 +58,22 @@ export default function JogoPage() {
   return (
     <main className="container-jogo">
       <div className="card-jogo">
-        <h1 className="titulo-jogo">🎲 Jogo de Dados</h1>
+        <h1 className="titulo-jogo">Jogo de Dados</h1>
 
         <h2>Rodada {rodada}</h2>
 
         <div className="jogadores">
-            <div>
-                <h3>Jogador 1</h3>
-                <img src={`/dados/dado${dados1[0]}.png`} alt="dado1" width={60} />
-                <img src={`/dados/dado${dados1[1]}.png`} alt="dado2" width={60} />
-            </div>
+          <div>
+            <h3>Jogador 1</h3>
+            <img src={`/dado/dado${dados1[0]}.png`} width={60} />
+            <img src={`/dado/dado${dados1[1]}.png`} width={60} />
+          </div>
 
-            <div>
-                <h3>Jogador 2</h3>
-                <img src={`/dados/dado${dados1[0]}.png`} alt="dado1" width={60} />
-                <img src={`/dados/dado${dados1[1]}.png`} alt="dado2" width={60} />
-            </div>
+          <div>
+            <h3>Jogador 2</h3>
+            <img src={`/dado/dado${dados2[0]}.png`} width={60} />
+            <img src={`/dado/dado${dados2[1]}.png`} width={60} />
+          </div>
         </div>
 
         <h3>{resultado}</h3>
@@ -93,16 +86,16 @@ export default function JogoPage() {
 
         {!fim ? (
           <button className="botao" onClick={rolarDados}>
-            Jogar (Jogador {jogadorAtual})
+            Jogar rodada
           </button>
         ) : (
           <div>
             <h2>
               {placar1 > placar2
-                ? "🏆 Jogador 1 venceu!"
+                ? "Jogador 1 venceu"
                 : placar2 > placar1
-                ? "🏆 Jogador 2 venceu!"
-                : "🤝 Empate geral!"}
+                ? "Jogador 2 venceu"
+                : "Empate geral"}
             </h2>
 
             <button className="botao" onClick={reiniciar}>
